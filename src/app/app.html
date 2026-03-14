@@ -1,28 +1,7 @@
 <div class="min-h-screen bg-base-200/40">
   <app-navbar></app-navbar>
-  <main class="space-y-14 pb-14">
-    <app-carousel></app-carousel>
-
-    <section class="mx-auto w-full max-w-7xl px-4">
-      <div class="mb-8 flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <p class="text-sm font-semibold uppercase tracking-[0.25em] text-primary">New Arrivals</p>
-          <h2 class="text-3xl font-bold md:text-4xl">Trending Products</h2>
-        </div>
-        <button class="btn btn-outline btn-sm rounded-full md:btn-md">View All</button>
-      </div>
-
-      <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-        <app-product-cards></app-product-cards>
-        <app-product-cards></app-product-cards>
-        <app-product-cards></app-product-cards>
-        <app-product-cards></app-product-cards>
-        <app-product-cards></app-product-cards>
-        <app-product-cards></app-product-cards>
-        <app-product-cards></app-product-cards>
-        <app-product-cards></app-product-cards>
-      </div>
-    </section>
+  <main class="pb-14">
+    <router-outlet></router-outlet>
   </main>
   <app-footer></app-footer>
 </div>
